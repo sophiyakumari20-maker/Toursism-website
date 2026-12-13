@@ -514,7 +514,7 @@ a{
   }
   .tempcard, .hillcard, .beachcard{
     width: 210px;
-   height:auto;
+   height:270px;
 
   }
   .templeimages, .hillcard img, .beachcard img{
