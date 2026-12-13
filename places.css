@@ -133,13 +133,14 @@ nav div {
   animation: templescroll 30s linear infinite;
   gap: 30px;
   padding: 20px 0;
+  align-items: flex-start;
 }
 
 
 
 .tempcard{
-  width: 300px;
-  height: 280px;
+ width: 300px;
+  height: auto;
   background: white;
   border-radius: 15px;
   overflow: hidden;
@@ -180,6 +181,7 @@ nav div {
   padding: 20px;
   text-align: center;
   overflow: hidden;
+  margin-top: -250px;
 }
 
 .hillscontent h1{
@@ -491,6 +493,9 @@ a{
   .temple, .hills, .beach{
     padding: 15px 10px;
   }
+  .hills{
+    margin-top:-250px
+  }
   .temple_content{
     margin-top: 20px;
   }
@@ -509,7 +514,8 @@ a{
   }
   .tempcard, .hillcard, .beachcard{
     width: 210px;
-   height: 300px;
+   height:auto;
+
   }
   .templeimages, .hillcard img, .beachcard img{
     width: 100%;
