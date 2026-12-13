@@ -509,10 +509,13 @@ a{
   }
   .tempcard, .hillcard, .beachcard{
     width: 210px;
-    height: 220px;
+    height:auto;
+    min-height: 420px;
   }
   .templeimages, .hillcard img, .beachcard img{
-    height: 150px;
+    height: 280px;
+    width: 100%;
+    object-fit: cover;
   }
   .tempcard h3, .hillcard h1, .beachcard h1{
     font-size: 16px;
